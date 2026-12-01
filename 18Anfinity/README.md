@@ -46,3 +46,9 @@ Here is one more task by ChatGPT:
 ![Base81](8AffinityCycular1.png)
 
 So it just gave me an image instead of description but I just don't have credits each time, so it's using them intelligently at least.
+
+---
+
+ChatGPT added it to gallery based on this task:
+
+> https://github.com/tambetvali/LaegnaBaseAlphabet/tree/main/18Anfinity - here are the both images and their AI source descriptions (I keep this kind of important pieces compatible to my open source framework, altough I cannot add tasks for every single piece - but this was a complex, long-standing idea. Create one additional short article, giving both images relative to local ![Image Name](./18Anfinity/imagename.png), where Image Name is it's label and imagename is filename with .png to be added as extension. I need github-flavor md code block, and gallery expression is somewhat laconic while 1-page additional story might come to end, and 5 lines might introduce it. It's really a gallery part of just 2 images, but it fits just before "
